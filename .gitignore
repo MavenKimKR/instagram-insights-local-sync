@@ -1,0 +1,13 @@
+.env
+.env.local
+.env.*.local
+
+data/raw/
+data/*.csv
+!data/*.example.csv
+!data/.gitkeep
+
+node_modules/
+.DS_Store
+Thumbs.db
+npm-debug.log*

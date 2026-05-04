@@ -1,0 +1,30 @@
+{
+  "name": "instagram-insights-local-sync",
+  "version": "0.1.0",
+  "description": "A local Instagram Insights collector for creators and small teams.",
+  "type": "commonjs",
+  "license": "MIT",
+  "private": false,
+  "bin": {
+    "instagram-insights-sync": "src/sync-all.js"
+  },
+  "scripts": {
+    "check": "node src/check-setup.js",
+    "check:live": "node src/check-setup.js --live",
+    "fetch:media": "node src/fetch-media.js --limit 10",
+    "sync": "node src/sync-all.js --limit 10 --write-csv --append-new",
+    "sync:dry": "node src/sync-all.js --limit 10",
+    "validate": "node src/validate-csv.js",
+    "test": "node src/check-setup.js && node src/validate-csv.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "instagram",
+    "instagram-api",
+    "instagram-insights",
+    "creator-tools",
+    "social-media-analytics"
+  ]
+}
